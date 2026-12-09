@@ -1,14 +1,13 @@
-torch>=2.0
-torch-geometric
-torch-scatter
-torch-sparse
-torch-cluster
-torch-spline-conv
-sentence-transformers
-pymupdf
-networkx
-scikit-learn
-numpy
-pandas
-matplotlib
-tqdm
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.10.0+cpu
+torch-geometric>=2.6,<3
+sentence-transformers>=3.4,<6
+pymupdf>=1.24,<2
+networkx>=3.2,<4
+scikit-learn>=1.5,<2
+numpy>=1.26,<3
+pandas>=2.2,<3
+matplotlib>=3.8,<4
+tqdm>=4.66,<5
+streamlit>=1.41,<2
+graphviz>=0.20,<1
