@@ -5,6 +5,40 @@ Contract analysis is a critical task in legal and business domains, where identi
 
 This project introduces a **graph-based learning framework** that represents contracts as structured graphs and applies **Graph Neural Networks (GNNs)** to perform context-aware contractual risk identification.
 
+## Live Interactive Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Contract_Risk_Intelligence-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://contract-risk-intelligence.streamlit.app/)
+
+Explore an interactive contract analysis application powered by Graph Attention Networks (GAT) and natural language processing.
+
+### Application Features
+
+- PDF contract upload and clause extraction
+- Semantic, structural and referential graph construction
+- GNN-based clause-level risk classification
+- Interactive contract graph visualization
+- Model performance and confusion matrix
+- Training loss and dataset distribution analytics
+- Downloadable clause-level analysis
+
+### Model Performance
+
+| Metric | Result |
+|---|---:|
+| Contracts processed | 242 |
+| Total graph nodes | 29,677 |
+| Training epochs | 50 |
+| Test accuracy | 85.69% |
+| High-risk recall | 87.50% |
+| High-risk precision | 9.72% |
+| Weighted F1-score | 90.82% |
+| Macro F1-score | 46.10% |
+
+**Research Disclaimer:** This application uses weakly supervised
+risk labels generated from a keyword lexicon. Predictions may
+contain false positives and false negatives and should not be
+interpreted as professional legal advice. Only upload public
+or synthetic contracts.
 ---
 
 ## Problem Statement
